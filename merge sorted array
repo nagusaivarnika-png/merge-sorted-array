@@ -1,0 +1,14 @@
+def merge(a,b):
+  i = j = 0
+  merged = []
+  while i < len(a) and j < len(b):
+    if a[i] < b[j]:
+      merged.append(a[i])
+      i += 1
+    else:
+      merged.append(b[j])
+      j += 1
+  return merged + a[i:] + b[j:]
+a = [1,2,3,4,0]
+b = [6,7,8,9,10]
+print(merge(a,b))
